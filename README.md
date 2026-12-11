@@ -1,7 +1,6 @@
 # Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
+**This is one of several static site templates that Matt is evaluating for use during instruction.**
 
 # Getting Started
 
